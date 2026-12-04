@@ -1,0 +1,6 @@
+Pillow
+# só para src/photos.py:
+insightface
+onnxruntime
+opencv-python
+numpy
